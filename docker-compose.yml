@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   db:
     image: mariadb:10.11
@@ -25,6 +23,7 @@ services:
       WORDPRESS_DB_USER: wordpress
       WORDPRESS_DB_PASSWORD: wordpress_password
       WORDPRESS_DB_NAME: wordpress
+      MOBILIZMIR_WHATSAPP: ${MOBILIZMIR_WHATSAPP:-}
     volumes:
       - ./wordpress:/var/www/html
 

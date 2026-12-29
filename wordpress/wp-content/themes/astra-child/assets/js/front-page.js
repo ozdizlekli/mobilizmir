@@ -68,7 +68,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if(heroCarName !== '' && heroIssues.size > 0) {
             let issuesList = Array.from(heroIssues).join(', ');
             let msg = `Merhaba, aracım için size özel bir paket oluşturdum.\n\nAraç Tipi: ${heroCarName}\nİhtiyacım Olan Hizmetler: ${issuesList}\n\nBu işlemler için fiyat teklifi ve randevu müsaitliği öğrenebilir miyim?`;
-            hWaBtn.href = `https://wa.me/905533459073?text=${encodeURIComponent(msg)}`;
+            hWaBtn.href = `https://wa.me/${window.MOBILIZMIR_WA || ''}?text=${encodeURIComponent(msg)}`;
         }
     }
     

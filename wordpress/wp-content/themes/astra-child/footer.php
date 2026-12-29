@@ -10,8 +10,8 @@ if ( ! defined( 'ABSPATH' ) ) {
   <div class="wrap">
     <h2 class="serif">Aracınız için randevu almaya hazır mısınız?</h2>
     <div>
-      <div class="tel-big serif">0553 345 90 73</div>
-      <div style="margin-top:14px;"><a href="https://wa.me/905533459073?text=Merhaba%2C%20web%20sitenizin%20ileti%C5%9Fim%20b%C3%B6l%C3%BCm%C3%BCnden%20ula%C5%9F%C4%B1yorum.%20Size%20bir%20sorum%20olacakt%C4%B1." class="btn solid">WhatsApp'tan Yazın</a></div>
+      <div class="tel-big serif">WhatsApp ile yazın</div>
+      <div style="margin-top:14px;"><a href="https://wa.me/<?php echo esc_attr(MOBILIZMIR_WA); ?>?text=Merhaba%2C%20web%20sitenizin%20ileti%C5%9Fim%20b%C3%B6l%C3%BCm%C3%BCnden%20ula%C5%9F%C4%B1yorum.%20Size%20bir%20sorum%20olacakt%C4%B1." class="btn solid">WhatsApp'tan Yazın</a></div>
     </div>
   </div>
 </div>
@@ -48,7 +48,7 @@ if ( ! defined( 'ABSPATH' ) ) {
             </div>
             <div class="ff-col">
                 <h4>İletişim</h4>
-                <p>İzmir / Türkiye<br><br>info@mobilizmir.com<br><br>+90 553 345 90 73</p>
+                <p>İzmir / Türkiye<br><br>info@mobilizmir.com<br><br>WhatsApp ile iletişime geçin</p>
             </div>
         </div>
         <div class="ff-bottom">
@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 </script>
 
-<a href="https://wa.me/905533459073?text=Merhaba%2C%20web%20siteniz%20%C3%BCzerinden%20ula%C5%9F%C4%B1yorum.%20H%C4%B1zl%C4%B1ca%20destek%20almak%20istiyorum." class="wa-fab" aria-label="WhatsApp">
+<a href="https://wa.me/<?php echo esc_attr(MOBILIZMIR_WA); ?>?text=Merhaba%2C%20web%20siteniz%20%C3%BCzerinden%20ula%C5%9F%C4%B1yorum.%20H%C4%B1zl%C4%B1ca%20destek%20almak%20istiyorum." class="wa-fab" aria-label="WhatsApp">
   <svg viewBox="0 0 32 32"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16.004c0 3.5 1.132 6.744 3.054 9.378L1.054 31.28l6.156-1.97C9.776 30.962 12.766 32 16.004 32 24.826 32 32 24.826 32 16.004 32 7.176 24.826 0 16.004 0zm9.084 22.618c-.378 1.064-2.202 1.98-3.038 2.1-.836.12-1.91.17-3.08-.194-.708-.222-1.616-.516-2.78-1.014-4.882-2.088-8.066-7.024-8.31-7.352-.244-.328-1.996-2.654-1.996-5.062 0-2.408 1.264-3.594 1.712-4.084.45-.49 .978-.612 1.302-.612.328 0 .652.004.938.016.302.014.706-.114 1.104.842.408.978 1.386 3.386 1.508 3.63.12.244.202.53.04.856-.162.328-.244.53-.49.816-.244.286-.514.64-.734.858-.244.244-.498.508-.214.998.284.49 1.264 2.084 2.714 3.376 1.866 1.662 3.436 2.176 3.926 2.42.49.244.776.204 1.062-.122.284-.328 1.224-1.428 1.55-1.918.326-.49.652-.408 1.1-.244.45.162 2.854 1.346 3.344 1.59.49.244.816.368.936.57.122.204.122 1.164-.256 2.228z"/></svg>
 </a>
 
@@ -269,7 +269,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 
 <!-- Floating WA -->
-<a href="https://wa.me/905533459073" class="wa-float-global" target="_blank" aria-label="WhatsApp">
+<a href="https://wa.me/<?php echo esc_attr(MOBILIZMIR_WA); ?>" class="wa-float-global" target="_blank" aria-label="WhatsApp">
     <svg viewBox="0 0 24 24" width="35" height="35" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
 

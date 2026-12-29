@@ -11,6 +11,6 @@
   - Far Temizliği
   - Boyasız Göçük Düzeltme
   - Periyodik Bakım
-- **Etkileşim:** Doğrudan WhatsApp (0540 187 20 03) hızlı randevu ve iletişim yönlendirmeleri, yapışkan WhatsApp butonu.
+- **Etkileşim:** Doğrudan WhatsApp ile hızlı randevu ve iletişim yönlendirmeleri, yapışkan WhatsApp butonu.
 - **Tipografi & Düzen:** Montserrat & Inter fontları, özel responsive flex header ve kart tasarımları.
 

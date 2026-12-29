@@ -60,7 +60,7 @@ get_header(); ?>
      <p class="hc-desc">Aracınızın en iyi halini ortaya çıkaran profesyonel detaylı temizlik ve koruma hizmetleri.</p>
      <div class="hc-buttons">
         <a href="#hizmetler" class="hc-btn-gold">PAKETLERİ İNCELE &rarr;</a>
-        <a href="https://wa.me/905533459073" class="hc-btn-outline">RANDEVU AL 
+        <a href="https://wa.me/<?php echo esc_attr(MOBILIZMIR_WA); ?>" class="hc-btn-outline">RANDEVU AL 
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" style="margin-left: 8px;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
         </a>
      </div>

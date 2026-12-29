@@ -17,6 +17,14 @@ add_action('wp_enqueue_scripts', function() {
 });
 
 // --------------------------------------------------------------------------
+// Telefon numarası koda yazılmaz: ortam değişkeninden okunur (örn. 90XXXXXXXXXX biçiminde, wa.me için).
+if (!defined('MOBILIZMIR_WA')) {
+    define('MOBILIZMIR_WA', getenv('MOBILIZMIR_WHATSAPP') ?: '');
+}
+add_action('wp_head', function() {
+    echo '<script>window.MOBILIZMIR_WA=' . wp_json_encode(MOBILIZMIR_WA) . ';</script>';
+});
+
 // 2) LocalBusiness Schema (SEO)
 // --------------------------------------------------------------------------
 add_action('wp_footer', function() {
@@ -27,7 +35,6 @@ add_action('wp_footer', function() {
         "name"         => "Mobilİzmir - Mobil Oto Bakım Hizmetleri",
         "image"        => $site_icon ? $site_icon : (get_stylesheet_directory_uri() . '/assets/mobilizmir-logo-new.jpg'),
         "url"          => home_url('/'),
-        "telephone"    => "+905533459073",
         "address"      => [
             "@type"           => "PostalAddress",
             "addressLocality" => "İzmir",
