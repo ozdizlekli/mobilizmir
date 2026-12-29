@@ -7,9 +7,19 @@
 
 İzmir'de adrese teslim mobil araç bakım hizmetleri için tasarladığım kurumsal web sitesi. **Astra çocuk teması (child theme)** üzerinde, sıfırdan yazdığım PHP şablonları, CSS ve JavaScript ile hazırlandı. Siyah-altın bir "premium" görünümü ve arka planda oynayan video temelli sinematik bir giriş var.
 
-![Giriş animasyonu](docs/mobilizmir-giris.gif)
+<p align="center">
+  <img src="docs/mobilizmir-giris.gif" alt="MOBİLİZMİR giriş animasyonu" width="800">
+  <br>
+  <sub><b>Sinematik giriş</b>: video arka plan ve menü</sub>
+</p>
 
-![Ana sayfa hero bölümü](docs/mobilizmir-hero.gif)
+<br>
+
+<p align="center">
+  <img src="docs/mobilizmir-hero.gif" alt="MOBİLİZMİR ana sayfa hero bölümü" width="800">
+  <br>
+  <sub><b>Ana sayfa hero bölümü</b>: başlık, istatistikler ve hizmet kartları</sub>
+</p>
 
 ## Özellikler
 
